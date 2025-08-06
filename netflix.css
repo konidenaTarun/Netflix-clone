@@ -1,0 +1,260 @@
+*{
+    margin:0;
+    padding: 0;
+    font-family: 'poppins', sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+    width: 100%;
+
+}
+.head{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)) , url(./header-image.png);
+    background-size: cover;
+    background-position: center;
+    padding: 10px 8%;
+    position: relative;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    padding: 10px 0;
+}
+.logo{
+    width: 150px;
+    cursor: pointer;
+}
+nav button{
+    border: 0;
+    outline: 0;
+    background:#db0001;
+    color: #fff;
+    padding: 7px 20px;
+    font-size: 12px;
+    border-radius: 4px;
+    margin-left:10px;
+    cursor: pointer;
+   
+
+}
+.demo1:hover{
+    transition: rotatex(180px);
+    /* transform: rotateX(180px); */
+    left: 5px;
+    background-color: rgba(240, 248, 255, 0.489);
+}
+.demo2:hover{
+      transition: rotatex(40px);
+    /* transform: rotateX(40px);  */
+    left: 5px;
+    background-color: rgba(240, 248, 255, 0.489);
+}
+.demo2{
+    display: inline-flex;
+    align-items: center;
+    background: transparent;
+    border: 1px solid white;
+    padding: 7px 10px;
+    transition:transform.10s linear; 
+}
+.demo2 img{
+    width: 10px;
+    margin-left: 10px;
+}
+.header{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    margin-top: 100px; ;
+}
+.header h1{
+    font-size: 60px;
+    line-height: 70px;
+    font-weight: 600;
+    max-width: 650px;
+
+}
+.header h3{
+    font-size: 400;
+    margin-bottom: 20px;
+
+}
+.header p{
+    font-size: 10;
+    margin-bottom: 650px;
+}
+.email{
+    background-color: white;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    background: transparent;
+    margin-top: 30px;
+    border: 1px solid white;
+    overflow: hidden;
+}
+.email input{
+    flex: 1;
+    border: 0;
+    outline: 0;
+    color: #fff;
+     background: transparent;
+    margin-left:20px;
+    font-size:30px;
+    
+}
+.email button{
+    background:#db0001;
+    border: 0;
+    outline: 0;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 15px 30px;
+
+
+}.body
+{
+    padding: 50px 12%;
+    font-size: 22px;
+
+
+}
+.demo3{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    flex-wrap: wrap;
+    padding:50px 0;  
+}
+.text{
+    flex-basis: 50%;
+    margin-bottom: 20px;
+
+}
+.image{
+     flex-basis: 50%;
+    margin-bottom: 20px;
+
+}
+.image img{
+    display: block;
+    width: 90%;
+    margin: auto;
+
+}
+.body h2{
+    font-size: 50px;
+    font-weight:  600 ;
+    margin-bottom: 20px;
+
+}
+.legs{
+    padding: 10px 12%;
+    /* text-align: center; */
+    font-size: 18px;
+
+}
+.leg h2 {
+    font-weight: 500;
+    font-size: 40px;
+}
+.sublist{
+    margin: 60px auto;
+    width: 100%;
+    max-width: 750px;
+
+
+}
+.sublist li{
+    list-style:none;
+    width: 100%;
+    padding: 5px;
+
+}
+.sublist label{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    font-size: 18px ;
+    font-weight: 500;
+    background-color: #303030;
+    margin-bottom: 2px;
+    cursor: pointer;
+    position: relative;
+}
+label::after{
+    content: "+";
+    font-size: 34px;
+    position: absolute;
+    right: 20px;
+    transition: transform 0.5s;
+}
+input[type="radio"]{
+    display: none;
+}
+.sublist .answer{
+    background-color: #303030;
+    text-align: left;
+    padding: 0 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s, padding 0.5s;
+}
+.sublist input[type="radio"]:checked + label + .answer{
+    max-height: 600px;
+    padding: 30px;
+
+}
+.sublist input[type="radio"]:checked + label::after{
+    transform: rotateY(135 deg);
+}
+.footer{
+    width: 100%;
+
+    /* height: 300px; */
+    /* background-color: #ffffffb3; */
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 10px;
+    margin-bottom: 30px ;
+
+}
+ul a{
+    display: block;
+    justify-content: space-between;
+    font-size: 0.87rem;
+    margin-top: 20px;
+
+
+}
+ul {
+    margin-top: 10px;
+
+}
+p {
+    font-size:1rem;
+}
+.start{
+    justify-content: center;
+    text-align: center;
+}
+.define{
+    /* height: 150px; */
+    text-align: center;
+    justify-content: center;
+   background: linear-gradient(to right, #ff69b4, #ffe6cc);
+   color: black;
+   font-size: 25px ;
+
+
+}
+
+
